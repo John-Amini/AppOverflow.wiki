@@ -17,7 +17,6 @@
 # 3. Search for Questions
 * All Users have the ability to see most recent questions.
 * All Users have the ability to see filtered questions.
-* Guest Users prompted to make an account when clicked.
 
 # 4. Upvote / Downvote Answer
 * Logged in User has the ability to upvote and downvote answers one time.
