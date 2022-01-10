@@ -1,1 +1,0 @@
-User authentication is done with a username (unique) and password along with a valid email that is unique.
