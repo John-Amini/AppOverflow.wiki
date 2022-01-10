@@ -1,7 +1,7 @@
 # 0. User Authentication
 * User authentication is done with a username (unique) and password along with a valid email that is unique.
 # 1. Ask Questions
-lkdsjfhlsadkjfhl
+
 # 2. Answer Questions
 
 # 3. Search for Questions
