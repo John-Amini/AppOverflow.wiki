@@ -10,8 +10,9 @@
 * Guest Users prompted to make an account when clicked.
 
 # 2. Answer Questions
-* Logged in User can answer questions
-* Logged in User can comment on answers
+* Logged in User can answer questions.
+* Logged in User can comment on answers.
+* Logged in User has the ability to edit and delete their own answers and comments.
 * Guest Users prompted to make an account when clicked
 
 # 3. Search for Questions
@@ -22,10 +23,8 @@
 * Logged in User has the ability to upvote and downvote answers one time.
 * Guest Users prompted to make an account when clicked
 
-# 5. Bonus: Question Categories
-
-# 6. Bonus: Comment on Questions / Answers
-
-# 7. Bonus: Polymorphic Up/Down Votes: Questions, Answers, Comments
-
-# 8. Bonus: Code Snippets in Answers
+# 5. Bonus
+* Question Categories
+* Comment on Questions/Answers
+* Polymorphic Up/Down Votes: Questions, Answers, Comments
+* Code Snippets in Answers
