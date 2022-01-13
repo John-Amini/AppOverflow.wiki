@@ -29,7 +29,12 @@
       * So that I can easily log out to keep my information secure.
 ## Questions
 ### Create Questions
+* As a logged in user, I want to be able to post a new question by hitting a create question button.
+  * When I'm on the `/new-question` page:
+    * I can write and submit a new question
 ### Delete Questions
+* As a logged in user I want to be able to delete my question by clicking a delete button associated with that question.
+  * When I'm on the '/'
 ### Edit Questions
 ### Viewing Questions
 ## Answers
