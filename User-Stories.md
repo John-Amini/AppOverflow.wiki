@@ -42,8 +42,28 @@
     * I can click "Edit to make permanent changes to the question I have posted.
       * So I can fix my errors and provide further information for my question.
 ### Viewing Questions
+* As any type of user, I want to be able to view a selection of the most recent questions.
+  * When I am on the `/` page:
+    * I can view the most recent questions
+      * So that I can see what questions others have recently.
 ## Answers
 ### Create Answers
+* As a logged in user, I want to be able to post a new answer to a specific by hitting a create answer button.
+  * When I'm on the `/questions/:id` page:
+    * I can write and submit a new answer
+      * So I can help others in need.
 ### Delete Answers
+* As a logged in user I want to be able to delete my answer by clicking a delete button associated with that answer.
+  * When I'm on the `/questions/:id` page:
+    * I can click "Delete" to permanently delete an answer I have posted.
+      * So I can delete my answers after realizing I was wrong.
 ### Edit Answers
+* As a logged in user, I want to be able to edit my answers by clicking an Edit button associated with the answer anywhere that answer appears.
+ * When I'm on the `/questions/:id` page:
+    * I can click "Edit to make permanent changes to the answer I have posted.
+      * So I can fix my answer after obtaining new information.
 ### Viewing Answers
+* As any type of user, I want to be able to view answers associated with a question.
+  * When I am on the `/questions/:id` page:
+    * I can view the answers to a question.
+      * So that I can see what answers people have posted to the current question.
