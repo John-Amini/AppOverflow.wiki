@@ -30,12 +30,15 @@
 ## Questions
 ### Create Questions
 * As a logged in user, I want to be able to post a new question by hitting a create question button.
-  * When I'm on the `/new-question` page:
+  * When I'm on the `/questions` page:
     * I can write and submit a new question
 ### Delete Questions
 * As a logged in user I want to be able to delete my question by clicking a delete button associated with that question.
-  * When I'm on the '/'
+  * When I'm on the '/questions/:id and /' pages:
+    * I can click "Delete" to permanently delete a question I have posted.
 ### Edit Questions
+* As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the question anywhere that question appears.
+ *
 ### Viewing Questions
 ## Answers
 ### Create Answers
