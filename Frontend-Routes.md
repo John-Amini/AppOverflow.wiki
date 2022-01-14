@@ -29,5 +29,8 @@ This page displays recent questions as well as a navigation bar with login/signu
 * `POST /questions/:id/answers
 * `DELETE /questions/:id/answers/:id`
 
-* `DELETE /questions/:id/answers/:id/comments`
-* `POST /questions/:id/answers/:id/comments`
+* `DELETE /questions/:id/comments`
+* `POST /questions/:id/comments`
+
+## `/users`
+* `GET /users`
