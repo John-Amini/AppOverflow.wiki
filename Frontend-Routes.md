@@ -26,7 +26,7 @@ This page displays recent questions as well as a navigation bar with login/signu
 * `PATCH/PUT /questions/:id/`
 * `DELETE /questions/:id`
 
-* `POST /questions/:id/answers
+* `POST /questions/:id/answers`
 * `DELETE /questions/:id/answers/:id`
 
 * `DELETE /questions/:id/comments`
