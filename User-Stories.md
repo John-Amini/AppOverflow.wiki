@@ -48,7 +48,7 @@
       * So that I can see what questions others have recently.
 ## Answers
 ### Create Answers
-* As a logged in user, I want to be able to post a new answer to a specific by hitting a create answer button.
+* As a logged in user, I want to be able to post a new answer to a specific question by hitting a create answer button.
   * When I'm on the `/questions/:id` page:
     * I can write and submit a new answer
       * So I can help others in need.
@@ -67,3 +67,28 @@
   * When I am on the `/questions/:id` page:
     * I can view the answers to a question.
       * So that I can see what answers people have posted to the current question.
+### Vote on Answers
+* As a logged in user, I want to be able to upvote and downvote answers.
+  * When I am on the `/questions/:id` page:
+    * I can upvote or downvote an answer by clicking an icon/button.
+      * So that I can vote on the most helpful and least helpful answers.
+### Create Comments
+* As a logged in user, I want to be able to post a new comment to a specific answer by hitting a create comment button associated with that answer.
+  * When I'm on the `/questions/:id` page:
+    * I can write and submit a new comment
+      * So I can help provide further information to an answer that is not mine.
+### Delete Comments
+* As a logged in user I want to be able to delete my comment by clicking a delete button associated with that comment.
+  * When I'm on the `/questions/:id` page:
+    * I can click "Delete" to permanently delete a comment I have posted.
+      * So I can delete my comments after realizing I was wrong.
+### Edit Comments
+* As a logged in user, I want to be able to edit my answers by clicking an Edit button associated with the comment anywhere that comment appears.
+ * When I'm on the `/questions/:id` page:
+    * I can click "Edit to make permanent changes to the comment I have posted.
+      * So I can fix my comment after obtaining new information.
+### Viewing Comments
+* As any type of user, I want to be able to view comments associated with an answer.
+  * When I am on the `/questions/:id` page:
+    * I can view the comments to an answer.
+      * So that I can see what comments people have said pertaining to an answer.
