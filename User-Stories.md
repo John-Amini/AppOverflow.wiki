@@ -27,6 +27,11 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent questions.
       * So that I can easily log out to keep my information secure.
+### View Users
+* As any type of user, I want to be able to see a list of users.
+  * While on the `/users` page
+    * I can see the list of users signed up to the website
+      * So that I can see who else has signed up for the website.
 ## Questions
 ### Create Questions
 * As a logged in user, I want to be able to post a new question by hitting a create question button.
@@ -72,6 +77,7 @@
   * When I am on the `/questions/:id` page:
     * I can upvote or downvote an answer by clicking an icon/button.
       * So that I can vote on the most helpful and least helpful answers.
+## Comment
 ### Create Comments
 * As a logged in user, I want to be able to post a new comment to a specific answer by hitting a create comment button associated with that answer.
   * When I'm on the `/questions/:id` page:
