@@ -38,7 +38,9 @@
     * I can click "Delete" to permanently delete a question I have posted.
 ### Edit Questions
 * As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the question anywhere that question appears.
- *
+ * When I'm on the `/questions/:id` and `/` pages:
+    * I can click "Edit to make permanent changes to the question I have posted.
+      * So I can fix my errors and provide further information for my question.
 ### Viewing Questions
 ## Answers
 ### Create Answers
