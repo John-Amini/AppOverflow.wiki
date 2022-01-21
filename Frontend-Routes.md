@@ -29,7 +29,7 @@ This page displays recent questions as well as a navigation bar with login/signu
 * `POST /questions/:id/answers`
 * `DELETE /questions/:id/answers/:id`
 
-* `DELETE /questions/:id/comments`
+* `DELETE /questions/:id/comments/:id`
 * `POST /questions/:id/comments`
 
 ## `/users`
