@@ -20,7 +20,6 @@
 
 # 4. Upvote / Downvote Answer
 * Logged in User has the ability to upvote and downvote answers one time.
-* Guest Users prompted to make an account when clicked
 
 # 5. Bonus
 * Question Categories
