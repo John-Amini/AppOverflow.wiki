@@ -13,7 +13,6 @@
 * Logged in User can answer questions.
 * Logged in User can comment on answers.
 * Logged in User has the ability to edit and delete their own answers and comments.
-* Guest Users prompted to make an account when clicked
 
 # 3. Search for Questions
 * All Users have the ability to see most recent questions.
